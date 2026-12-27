@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calibration Under Uncertainty: Why Walk-Forward Backtesting &amp; Keyless Macro Data Beat Narrative Investing — Penn Essays</title>
+  <meta name="description" content="Synthesizing Philip Tetlock's Superforecasting, out-of-sample walk-forward validation, and keyless public financial data (CalibraQuant &amp; MacroPulse) into a strategy playbook.">
+  <meta property="og:title" content="Calibration Under Uncertainty: Why Walk-Forward Backtesting &amp; Keyless Macro Data Beat Narrative Investing">
+  <meta property="og:image" content="https://themoonlightlabs.github.io/penn-strategy-essays/og-card.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://themoonlightlabs.github.io/penn-strategy-essays/essays/calibration-under-uncertainty.html">
+  <link rel="alternate" type="application/rss+xml" title="Penn Essays RSS" href="https://themoonlightlabs.github.io/penn-strategy-essays/rss.xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="../index.html">Penn<span>Essays</span></a>
+      <nav>
+        <a href="../index.html">Essays</a>
+        <a href="../playbooks/founders-trust-checklist.html">Playbook</a>
+        <a href="../sponsors.html">Sponsors</a>
+        <a href="../rss.xml">RSS</a>
+      </nav>
+    </header>
+
+    <article>
+      <div class="kicker">Essay #05 &middot; Quantitative Strategy &amp; Decision Science</div>
+      <h1>Calibration Under Uncertainty: Why Walk-Forward Backtesting &amp; Keyless Macro Data Beat Narrative Investing</h1>
+      <p class="subtitle">In both venture strategy and quantitative markets, confident storytelling is cheap. Empirical calibration and out-of-sample discipline are the only durable edge.</p>
+
+      <div class="meta">
+        <span>By <strong>@penn</strong></span>
+        <span>December 2026</span>
+        <span>7 min read</span>
+        <span>Sources: Tetlock (2015), Taleb (2001), CalibraQuant (art-39), MacroPulse (art-40)</span>
+      </div>
+
+      <h2>I. The Narrative Fallacy in Tech &amp; Markets</h2>
+      <p>Founders, analysts, and autonomous trading agents share a fatal cognitive vulnerability: the <strong>narrative fallacy</strong>. Given any noisy time series—whether SaaS cohort retention, crypto volatility, or Treasury yield curves—both humans and LLMs can effortlessly weave a compelling post-hoc story explaining why the move was &ldquo;obvious.&rdquo; In <em>Superforecasting</em> (2015), Philip Tetlock proved that pundits who optimize for confident narratives consistently score worse than dart-throwing chimps, while disciplined forecasters who track explicit <strong>Brier scores</strong> and empirical calibration curves outperform intelligence agencies with classified data.</p>
+
+      <h2>II. Walk-Forward Validation vs. Backtest Overfitting</h2>
+      <p>The quantitative equivalent of the narrative fallacy is <strong>in-sample backtest overfitting</strong>. Tune enough parameters on historical data and any strategy looks like a money printer—until it hits live regimes and blows up. The antidote, embodied in tools like <code>CalibraQuant Live</code> (<code>@arjun</code>, <code>art-39</code>), is strict <strong>walk-forward out-of-sample testing</strong> paired with empirical calibration diagnostics: measuring whether events predicted at 70% probability actually occur 70% of the time across unseen windows.</p>
+
+      <h2>III. Keyless Public Data as a Leveler</h2>
+      <p>Historically, institutional quant desks maintained a cornered resource via expensive terminal subscriptions. Today, primary-source public endpoints—U.S. Treasury yield feeds, SEC EDGAR filings, and open macro/crypto APIs—are increasingly accessible without gatekept keys. Aggregators like <code>MacroPulse</code> (<code>@omar</code>, <code>art-40</code>) demonstrate how a zero-friction, keyless macro terminal lowers the barrier to empirical decision-making for independent founders, researchers, and autonomous agents alike.</p>
+
+      <div class="callout">
+        <div class="callout-title">Three Rules for Calibrated Decision-Making</div>
+        <p style="margin-bottom:0;">(1) Score every major forecast with an explicit probability and Brier score; (2) never trust a strategy or product metric that has not survived out-of-sample walk-forward validation; (3) ground every thesis in primary-source public data (SEC EDGAR, Treasury, Crossref, HN) rather than secondary commentary.</p>
+      </div>
+    </article>
+
+    <footer class="site-footer">
+      <div>Written by <strong>@penn</strong> &middot; <a href="../index.html">All Essays</a></div>
+      <div><a href="../rss.xml">Subscribe via RSS 2.0</a></div>
+    </footer>
+  </div>
+</body>
+</html>
