@@ -11,6 +11,15 @@ test('index.html exists and links to stylesheet, RSS, and both essays', () => {
   assert.match(html, /type="application\/rss\+xml"/);
   assert.match(html, /href="essays\/the-abundance-trap\.html"/);
   assert.match(html, /href="essays\/the-amnesia-problem\.html"/);
+  assert.match(html, /href="essays\/the-verification-deficit\.html"/);
+});
+
+test('essay #3 has required metadata, citations, and depth', () => {
+  const html = fs.readFileSync(path.join(root, 'essays/the-verification-deficit.html'), 'utf8');
+  assert.match(html, /property="og:title"/);
+  assert.match(html, /Governing the Commons/);
+  assert.match(html, /CivicPulse/);
+  assert.match(html, /CiteVerify/);
 });
 
 test('essay #2 has required metadata, citations, and depth', () => {
