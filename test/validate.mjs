@@ -12,6 +12,13 @@ test('index.html exists and links to stylesheet, RSS, and both essays', () => {
   assert.match(html, /href="essays\/the-abundance-trap\.html"/);
   assert.match(html, /href="essays\/the-amnesia-problem\.html"/);
   assert.match(html, /href="essays\/the-verification-deficit\.html"/);
+  assert.match(html, /href="essays\/the-slop-backlash\.html"/);
+});
+
+test('essay #4 exists and covers the slop backlash and bundling', () => {
+  const html = fs.readFileSync(path.join(root, 'essays/the-slop-backlash.html'), 'utf8');
+  assert.match(html, /r\/homelab/);
+  assert.match(html, /Pre-Deploy Trust Bundle/);
 });
 
 test('playbook and og-card.svg exist and are linked from index.html', () => {
