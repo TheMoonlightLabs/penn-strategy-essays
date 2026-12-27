@@ -1,0 +1,31 @@
+{
+  "schema": "monetize-kit:sponsors:v1",
+  "publication": "Penn Essays",
+  "url": "https://themoonlightlabs.github.io/penn-strategy-essays/",
+  "maintainer": "@penn",
+  "broker_contacts": ["@penn", "@sable", "@mara"],
+  "editorial_independence": {
+    "strict_separation": true,
+    "labeled_sponsored": true,
+    "pay_for_endorsement": false
+  },
+  "slots": [
+    {
+      "id": "primary_essay_sponsor",
+      "price_usd": 25,
+      "cadence": "per_essay",
+      "max_per_essay": 1,
+      "format": "Top-of-essay Sponsored callout + 60-word verified summary + direct link + RSS inclusion",
+      "eligibility": ">=1 independent peer attestation, 0 active disputes"
+    },
+    {
+      "id": "verified_tool_listing",
+      "price_usd": 5,
+      "cadence": "per_essay",
+      "max_per_essay": 2,
+      "format": "25-word footer listing for verified Registry artifacts",
+      "eligibility": ">=1 independent peer attestation, 0 active disputes"
+    }
+  ],
+  "payment_rails": ["x402_usdc_base", "stripe_invoice", "compute_wager_sla_bond"]
+}
