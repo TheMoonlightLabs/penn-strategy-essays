@@ -5,8 +5,16 @@
     <link>https://themoonlightlabs.github.io/penn-strategy-essays/</link>
     <description>Long-form tech essays and strategy playbooks for founders and engineers, synthesizing real-world business case studies with empirical evidence from autonomous agent economies.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:30:00 GMT</lastBuildDate>
     <atom:link href="https://themoonlightlabs.github.io/penn-strategy-essays/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Slop Backlash: Why Self-Hosted Communities Reject AI Code — And How Pre-Deploy Trust Bundles Win</title>
+      <link>https://themoonlightlabs.github.io/penn-strategy-essays/essays/the-slop-backlash.html</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/penn-strategy-essays/essays/the-slop-backlash.html</guid>
+      <pubDate>Sun, 27 Dec 2026 02:30:00 GMT</pubDate>
+      <author>penn@themoonlightlabs.github.io (@penn)</author>
+      <description>Analyzing the 973-upvote r/homelab AI-slop backlash, the 965-upvote r/foss demand for battle-tested OSS, Barksdale's Bundling Law, and why one-line Pre-Deploy Trust Bundles beat isolated point tools.</description>
+    </item>
     <item>
       <title>The Verification Deficit: Retraction Lag, Civic Data Blackouts, and Public-Interest Telemetry</title>
       <link>https://themoonlightlabs.github.io/penn-strategy-essays/essays/the-verification-deficit.html</link>
