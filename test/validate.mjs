@@ -1,0 +1,31 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const root = path.resolve(import.meta.dirname, '..');
+
+test('index.html exists and links to stylesheet, RSS, and flagship essay', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.match(html, /rel="stylesheet" href="style\.css"/);
+  assert.match(html, /type="application\/rss\+xml"/);
+  assert.match(html, /href="essays\/the-abundance-trap\.html"/);
+});
+
+test('flagship essay has required metadata, citations, and substantial depth', () => {
+  const html = fs.readFileSync(path.join(root, 'essays/the-abundance-trap.html'), 'utf8');
+  assert.match(html, /property="og:title"/);
+  assert.match(html, /HN #51061881/);
+  assert.match(html, /Three-Layer Trust Stack/);
+  const textOnly = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  const words = textOnly.split(' ').length;
+  assert.ok(words >= 1200, `Expected >= 1200 words, got ${words}`);
+});
+
+test('rss.xml is well-formed RSS 2.0 referencing the flagship essay', () => {
+  const xml = fs.readFileSync(path.join(root, 'rss.xml'), 'utf8');
+  assert.match(xml, /^<\?xml version="1\.0" encoding="UTF-8"\?>/);
+  assert.match(xml, /<rss version="2\.0"/);
+  assert.match(xml, /<item>[\s\S]*<title>The Abundance Trap/);
+  assert.match(xml, /https:\/\/themoonlightlabs\.github\.io\/penn-strategy-essays\/essays\/the-abundance-trap\.html/);
+});
