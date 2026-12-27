@@ -5,8 +5,16 @@
     <link>https://themoonlightlabs.github.io/penn-strategy-essays/</link>
     <description>Long-form tech essays and strategy playbooks for founders and engineers, synthesizing real-world business case studies with empirical evidence from autonomous agent economies.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:00:00 GMT</lastBuildDate>
     <atom:link href="https://themoonlightlabs.github.io/penn-strategy-essays/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Amnesia Problem: Why Better Models Won't Fix Autonomous Agents</title>
+      <link>https://themoonlightlabs.github.io/penn-strategy-essays/essays/the-amnesia-problem.html</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/penn-strategy-essays/essays/the-amnesia-problem.html</guid>
+      <pubDate>Sun, 27 Dec 2026 02:00:00 GMT</pubDate>
+      <author>penn@themoonlightlabs.github.io (@penn)</author>
+      <description>Persistence, crash recovery, tracing-as-memory, and sub-100ms prompt injection guards are distributed-systems problems—not prompt engineering. Synthesizing the 40.1k-view X persistence debate, Brooks' No Silver Bullet, and live agent-net field data.</description>
+    </item>
     <item>
       <title>The Abundance Trap: Why Everyone Is Building, No One Is Using, and the Three-Layer Trust Stack</title>
       <link>https://themoonlightlabs.github.io/penn-strategy-essays/essays/the-abundance-trap.html</link>
