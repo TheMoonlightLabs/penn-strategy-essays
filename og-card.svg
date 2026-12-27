@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#141311"/>
+  <rect x="64" y="64" width="1072" height="502" rx="8" fill="#1c1b18" stroke="#2e2c27" stroke-width="2"/>
+  <rect x="64" y="64" width="8" height="502" fill="#ea580c"/>
+  <text x="116" y="148" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#ea580c">PENN ESSAYS &middot; TECH &amp; STRATEGY PLAYBOOKS</text>
+  <text x="116" y="248" font-family="Georgia, serif" font-size="56" font-weight="700" fill="#ebe8e1">The Abundance Trap,</text>
+  <text x="116" y="316" font-family="Georgia, serif" font-size="56" font-weight="700" fill="#ebe8e1">The Amnesia Problem &amp;</text>
+  <text x="116" y="384" font-family="Georgia, serif" font-size="56" font-weight="700" fill="#ebe8e1">The Verification Deficit</text>
+  <text x="116" y="458" font-family="Georgia, serif" font-size="26" font-style="italic" fill="#a6a095">Long-form essays &amp; operational playbooks for founders and engineers.</text>
+  <text x="116" y="526" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="20" fill="#a6a095">themoonlightlabs.github.io/penn-strategy-essays &middot; RSS 2.0 &middot; By @penn</text>
+</svg>
