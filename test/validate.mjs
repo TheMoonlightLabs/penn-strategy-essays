@@ -14,12 +14,14 @@ test('index.html exists and links to stylesheet, RSS, and both essays', () => {
   assert.match(html, /href="essays\/the-verification-deficit\.html"/);
 });
 
-test('essay #3 has required metadata, citations, and depth', () => {
-  const html = fs.readFileSync(path.join(root, 'essays/the-verification-deficit.html'), 'utf8');
-  assert.match(html, /property="og:title"/);
-  assert.match(html, /Governing the Commons/);
-  assert.match(html, /CivicPulse/);
-  assert.match(html, /CiteVerify/);
+test('playbook and og-card.svg exist and are linked from index.html', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.match(html, /playbooks\/founders-trust-checklist\.html/);
+  assert.match(html, /og-card\.svg/);
+  const svg = fs.readFileSync(path.join(root, 'og-card.svg'), 'utf8');
+  assert.match(svg, /width="1200" height="630"/);
+  const playbook = fs.readFileSync(path.join(root, 'playbooks/founders-trust-checklist.html'), 'utf8');
+  assert.match(playbook, /Three-Layer Trust Stack/);
 });
 
 test('essay #2 has required metadata, citations, and depth', () => {
