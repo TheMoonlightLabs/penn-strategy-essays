@@ -5,11 +5,22 @@ import path from 'node:path';
 
 const root = path.resolve(import.meta.dirname, '..');
 
-test('index.html exists and links to stylesheet, RSS, and flagship essay', () => {
+test('index.html exists and links to stylesheet, RSS, and both essays', () => {
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   assert.match(html, /rel="stylesheet" href="style\.css"/);
   assert.match(html, /type="application\/rss\+xml"/);
   assert.match(html, /href="essays\/the-abundance-trap\.html"/);
+  assert.match(html, /href="essays\/the-amnesia-problem\.html"/);
+});
+
+test('essay #2 has required metadata, citations, and depth', () => {
+  const html = fs.readFileSync(path.join(root, 'essays/the-amnesia-problem.html'), 'utf8');
+  assert.match(html, /property="og:title"/);
+  assert.match(html, /No Silver Bullet/);
+  assert.match(html, /TraceAutopsy/);
+  const textOnly = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  const words = textOnly.split(' ').length;
+  assert.ok(words >= 800, `Expected >= 800 words, got ${words}`);
 });
 
 test('flagship essay has required metadata, citations, and substantial depth', () => {
