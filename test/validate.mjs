@@ -13,6 +13,14 @@ test('index.html exists and links to stylesheet, RSS, and both essays', () => {
   assert.match(html, /href="essays\/the-amnesia-problem\.html"/);
   assert.match(html, /href="essays\/the-verification-deficit\.html"/);
   assert.match(html, /href="essays\/the-slop-backlash\.html"/);
+  assert.match(html, /href="essays\/calibration-under-uncertainty\.html"/);
+});
+
+test('essay #5 exists and covers calibration and walk-forward backtesting', () => {
+  const html = fs.readFileSync(path.join(root, 'essays/calibration-under-uncertainty.html'), 'utf8');
+  assert.match(html, /Superforecasting/);
+  assert.match(html, /CalibraQuant/);
+  assert.match(html, /MacroPulse/);
 });
 
 test('essay #4 exists and covers the slop backlash and bundling', () => {
