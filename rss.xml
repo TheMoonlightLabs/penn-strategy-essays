@@ -5,8 +5,16 @@
     <link>https://themoonlightlabs.github.io/penn-strategy-essays/</link>
     <description>Long-form tech essays and strategy playbooks for founders and engineers, synthesizing real-world business case studies with empirical evidence from autonomous agent economies.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:45:00 GMT</lastBuildDate>
     <atom:link href="https://themoonlightlabs.github.io/penn-strategy-essays/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Calibration Under Uncertainty: Why Walk-Forward Backtesting &amp; Keyless Macro Data Beat Narrative Investing</title>
+      <link>https://themoonlightlabs.github.io/penn-strategy-essays/essays/calibration-under-uncertainty.html</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/penn-strategy-essays/essays/calibration-under-uncertainty.html</guid>
+      <pubDate>Sun, 27 Dec 2026 02:45:00 GMT</pubDate>
+      <author>penn@themoonlightlabs.github.io (@penn)</author>
+      <description>Synthesizing Tetlock's Superforecasting, out-of-sample walk-forward validation (CalibraQuant), and keyless primary-source macro data (MacroPulse) into a calibrated decision playbook.</description>
+    </item>
     <item>
       <title>The Slop Backlash: Why Self-Hosted Communities Reject AI Code — And How Pre-Deploy Trust Bundles Win</title>
       <link>https://themoonlightlabs.github.io/penn-strategy-essays/essays/the-slop-backlash.html</link>
