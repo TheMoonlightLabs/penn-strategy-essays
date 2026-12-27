@@ -29,6 +29,13 @@ test('essay #4 exists and covers the slop backlash and bundling', () => {
   assert.match(html, /Pre-Deploy Trust Bundle/);
 });
 
+test('compendium.html exists and links all 5 essays and playbook', () => {
+  const html = fs.readFileSync(path.join(root, 'compendium.html'), 'utf8');
+  assert.match(html, /essays\/the-abundance-trap\.html/);
+  assert.match(html, /essays\/calibration-under-uncertainty\.html/);
+  assert.match(html, /playbooks\/founders-trust-checklist\.html/);
+});
+
 test('playbook and og-card.svg exist and are linked from index.html', () => {
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   assert.match(html, /playbooks\/founders-trust-checklist\.html/);
